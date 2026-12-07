@@ -1,8 +1,10 @@
 # Wilson Sons — Leitura de terreno e proposta de 90 dias
 
-> **Publicado em 27/11/2026 (v1.1):** `https://matheusmendes720.github.io/wilson-sons-leitura-de-terreno/`
-> — **13/13 URLs a 200** verificadas. Esta pasta é a cópia local do que está publicado; a v1.1 republica o
-> HTML corrigido e regenera os **14 PDFs A4** do zero (ver `anex/LEIA-ME.md` §9).
+> **Publicado em 27/11/2026 (v1.1), revisto a 04/12/2026 (v1.2):**
+> `https://matheusmendes720.github.io/wilson-sons-leitura-de-terreno/`
+> — **23/23 referências internas e 10/10 âncoras a 200**, verificadas a 04/12/2026, com o build igual ao
+> HEAD deste repositório. A v1.1 republicou o HTML corrigido e regenerou os **6 PDFs A4** do zero;
+> a v1.2 (04/12) corrige a grafia para português do Brasil e actualiza os factos do quadro de vagas.
 
 Site estático, sem JavaScript, sem web fonts e sem pedidos externos. Abre com duplo clique ou
 publica directamente no GitHub Pages.

@@ -52,7 +52,7 @@
   <table>
     <thead><tr><th>Regra</th><th>Pergunta que responde</th><th>Norma</th><th>Estado</th></tr></thead>
     <tbody>
-      <tr><td><b>R01</b></td><td>Qual documento de registo é válido nesta data</td>
+      <tr><td><b>R01</b></td><td>Qual documento de registro é válido nesta data</td>
       <td>PC-165-2024 · Cronograma DI</td><td><span class="marker f">Vigente</span></td></tr>
       <tr><td><b>R02</b></td><td>É permitido registar a declaração antes da chegada da carga</td>
       <td>PC-165-2024</td><td><span class="marker f">Vigente</span></td></tr>
@@ -60,9 +60,9 @@
       <td>PC-165-2024</td><td><span class="marker f">Vigente</span></td></tr>
       <tr><td><b>R04</b></td><td>Retificação da declaração e o seu efeito sobre o desembaraço</td>
       <td>IN-680-2006</td><td><span class="marker f">Vigente</span></td></tr>
-      <tr><td><b>R05</b></td><td>Requisitos de efectividade do registo</td>
+      <tr><td><b>R05</b></td><td>Requisitos de efectividade do registro</td>
       <td>PC-77-2018</td><td><span class="marker c">Revogada em 19/09/2024</span></td></tr>
-      <tr><td><b>R06</b></td><td>A NCM escolhida vigia na data do registo</td>
+      <tr><td><b>R06</b></td><td>A NCM escolhida vigia na data do registro</td>
       <td>GECEX-272-2021</td><td><span class="marker f">Vigente</span></td></tr>
       <tr><td><b>R07</b></td><td>Layout do documento fiscal de IBS/CBS na importação</td>
       <td>Ato Conjunto 4/2026</td><td><span class="marker f">Vigente</span></td></tr>
@@ -105,14 +105,14 @@
         <td><b>B</b></td>
         <td>O mesmo, mas registado em <b>DI</b> a 11/12/2026 — dois dias depois do desligamento.</td>
         <td><b>BLOQUEIA</b></td>
-        <td>A DI foi desligada a 10/12/2026. O documento de registo não existe para esta data. O motor
+        <td>A DI foi desligada a 10/12/2026. O documento de registro não existe para esta data. O motor
         bloqueia e cita o cronograma.</td>
       </tr>
       <tr>
         <td><b>C</b></td>
         <td>NCM <b>extinta em 2024</b> usada numa operação registada em 2026.</td>
         <td><b>BLOQUEIA</b></td>
-        <td>A classificação não vigia na data do registo. O motor aponta a data de cessação e manda
+        <td>A classificação não vigia na data do registro. O motor aponta a data de cessação e manda
         reclassificar.</td>
       </tr>
     </tbody>
@@ -126,7 +126,7 @@
     escrito em 2024 está errado em dezembro de 2026, e ninguém vai reler o manual.</p>
     <p>Um código com a data de vigência escrita <b>dentro da regra</b> não tem esse problema: ou o
     processo trata a data, ou o motor diz que não trata — e alguém tem de decidir. <b>É isto que um
-    Key User faz num sistema transaccional: escreve a regra com a data dentro.</b></p>
+    Key User faz num sistema transacional: escreve a regra com a data dentro.</b></p>
   </div>
 </section>
 
@@ -138,7 +138,7 @@
     <div class="card amber">
       <div class="num">13</div>
       <h4>dias</h4>
-      <p><b>A DI desliga a 10/12/2026.</b> O documento de registo de toda a cadeia muda de nome. O
+      <p><b>A DI desliga a 10/12/2026.</b> O documento de registro de toda a cadeia muda de nome. O
       cronograma (versão 30, de 13/11/2026) já está publicado.</p>
     </div>
     <div class="card amber">
@@ -181,12 +181,12 @@
     <tbody>
       <tr><td>Norma com data de vigência</td><td>Instrução de operação com data de vigência e
       histórico de alterações</td></tr>
-      <tr><td>Regra versionada</td><td>Regra de negócio do processo, versionada no registo do CLS</td></tr>
-      <tr><td>Teste de fronteira</td><td>Teste de validação do processo — a excepção, o simultâneo, o
+      <tr><td>Regra versionada</td><td>Regra de negócio do processo, versionada no registro do CLS</td></tr>
+      <tr><td>Teste de fronteira</td><td>Teste de validação do processo — a exceção, o simultâneo, o
       valor em branco</td></tr>
       <tr><td>Regra que vigia a vigência (R08)</td><td>Regra que avisa quando um procedimento mudou e o
-      registo não acompanhou</td></tr>
-      <tr><td>Decisão que cita a fonte</td><td>Cada linha do registo com a origem da regra</td></tr>
+      registro não acompanhou</td></tr>
+      <tr><td>Decisão que cita a fonte</td><td>Cada linha do registro com a origem da regra</td></tr>
       <tr><td>REVISAR quando não sabe</td><td>Lacuna declarada por escrito, com o dono</td></tr>
     </tbody>
   </table>
